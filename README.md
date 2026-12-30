@@ -1,5 +1,10 @@
 # Structured Extraction Schema Design Skill for ChatGPT/Codex
 
+![MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
+![Animated demo](demo.gif)
+
+
 A structured extraction schema design skill for ChatGPT/Codex that designs extraction schemas with grounding, validation, and ambiguity handling for LLM pipelines.
 
 This structured extraction schema design is for creators and builders who use ChatGPT/Codex and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable structured extraction schema design workflow instead of improvising each time.
